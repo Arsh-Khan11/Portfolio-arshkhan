@@ -1,0 +1,4 @@
+project_id = "ntelscesvhummtlfzjyo"
+
+[functions.recommend-projects]
+verify_jwt = false
